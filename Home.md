@@ -31,7 +31,7 @@ Wires
 # Methodology
 
 1. For the head tracker, this [tutorial](https://github.com/Razor-AHRS/razor-9dof-ahrs/wiki/Tutorial) by ptrbrtz was used as a guide. Some changes to the code was done to suit the project. The head tracker used in this project is the SparkFun 9DOF Razor IMU. It was first programmed using wires, then integrated to be Bluetooth compatible.
-
+![SparkFun 9DOF Razor IMU](https://cdn.sparkfun.com//assets/parts/4/3/8/7/10125-04b.jpg)
 2. For the LiPo Battery USB charger, the [SparkFun LiPo USB Hookup Guide](https://learn.sparkfun.com/tutorials/lipo-usb-charger-hookup-guide) provides a great insight on how to begin using LiPo batteries.
 
 3. A [Bluetooth Module Tutorial by SparkFun](https://learn.sparkfun.com/tutorials/using-the-bluesmirf/all) describe how the Bluetooth Modules are setup to communicate and link automatically. Reading the [Command Reference and User's Guide of RN-41](https://cdn.sparkfun.com/assets/1/e/e/5/d/5217b297757b7fd3748b4567.pdf) is highly recommended as it provides useful information in programming the Bluetooth modules through command mode.
