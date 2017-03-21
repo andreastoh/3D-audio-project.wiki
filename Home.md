@@ -21,15 +21,17 @@ This tutorial describes the process needed to build a 3D audio device that is po
 [BlueSMiRF Silver](https://www.sparkfun.com/products/12577)/ [Bluetooth Mate Silver](https://www.sparkfun.com/products/12576) x 2  
 [Mini Pushbuttons](https://www.sparkfun.com/products/97) x 2  
 [Latching Pushbuttons](https://www.sparkfun.com/products/11966) x 2  
-14-pin Stackable Header x 2  
 [10K Potentiometer with Knob](https://www.sparkfun.com/products/9806)  
 [Slide Switch](https://www.sparkfun.com/products/9609)  
 [Thumb Joystick](https://www.sparkfun.com/products/9032)  
-[Thumb Joystick Breakout](https://www.sparkfun.com/products/9110)
+[Thumb Joystick Breakout](https://www.sparkfun.com/products/9110)  
+14-pin Stackable Header x 2  
 Wires  
 
 # Methodology
 
 1. For the head tracker, this [tutorial](https://github.com/Razor-AHRS/razor-9dof-ahrs/wiki/Tutorial) by ptrbrtz was used as a guide. Some changes to the code was done to suit the project. The head tracker used in this project is the SparkFun 9DOF Razor IMU. It was first programmed using wires, then integrated to be Bluetooth compatible.
 
-2.
+2. For the LiPo Battery USB charger, the [SparkFun LiPo USB Hookup Guide](https://learn.sparkfun.com/tutorials/lipo-usb-charger-hookup-guide) provides a great insight on how to begin using LiPo batteries.
+
+3. A [Bluetooth Module Tutorial by SparkFun](https://learn.sparkfun.com/tutorials/using-the-bluesmirf/all) describe how the Bluetooth Modules are setup to communicate and link automatically. Reading the [Command Reference and User's Guide of RN-41](https://cdn.sparkfun.com/assets/1/e/e/5/d/5217b297757b7fd3748b4567.pdf) is highly recommended as it provides useful information in programming the Bluetooth modules through command mode.
