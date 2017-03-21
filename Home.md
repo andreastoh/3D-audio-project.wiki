@@ -28,6 +28,7 @@ This tutorial describes the process needed to build a 3D audio device that is po
 14-pin Stackable Header x 2  
 Wires  
 Headphones  
+5V Power Bank  
 
 # Methodology
 
