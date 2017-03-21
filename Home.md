@@ -1,4 +1,4 @@
-![ATTIX Device](3D-audio-project/Pictures/WhatsApp Image 2017-03-21 at 01.22.31.jpeg)Welcome to the 3D-audio-project wiki!
+Welcome to the 3D-audio-project wiki!
 
 This wiki is a guide on how to build a device which can playback 3D audio from a Single Sound Source and Multiple Sound Sources using either a joystick or a head tracking Inertial Movement Unit (IMU).
 
