@@ -12,18 +12,20 @@ This tutorial describes the process needed to build a 3D audio device that is po
 
 # Materials
 
-Teensy 3.2  
-Teensy Audio Adapter  
-SparkFun 9DOF Razor IMU  
-FTDI Breakout Board  
-LiPo Battery and Battery Charger  
-BlueSMiRF Silver/ Bluetooth Mate Silver x 2  
-Pushbuttons x 2  
-Toggle Buttons x 2  
+[Teensy 3.2](https://www.pjrc.com/store/teensy32.html)  
+[Teensy Audio Adapter](https://www.pjrc.com/store/teensy3_audio.html)  
+[SparkFun 9DOF Razor IMU](https://www.sparkfun.com/products/10736)  
+[FTDI Breakout Board](https://www.sparkfun.com/products/9716)  
+[400 mAh LiPo Battery](https://www.sparkfun.com/products/13851) 
+[LiPo Battery Charger](https://www.sparkfun.com/products/11231)  
+[BlueSMiRF Silver](https://www.sparkfun.com/products/12577)/ [Bluetooth Mate Silver](https://www.sparkfun.com/products/12576) x 2  
+[Mini Pushbuttons](https://www.sparkfun.com/products/97) x 2  
+[Latching Pushbuttons](https://www.sparkfun.com/products/11966) x 2  
 14-pin Stackable Header x 2  
-10K Potentiometer  
-Switch  
-Joystick  
+[10K Potentiometer with Knob](https://www.sparkfun.com/products/9806)  
+[Slide Switch](https://www.sparkfun.com/products/9609)  
+[Thumb Joystick](https://www.sparkfun.com/products/9032)  
+[Thumb Joystick Breakout](https://www.sparkfun.com/products/9110)
 Wires  
 
 # Methodology
