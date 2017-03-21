@@ -27,6 +27,7 @@ This tutorial describes the process needed to build a 3D audio device that is po
 [Thumb Joystick Breakout](https://www.sparkfun.com/products/9110)  
 14-pin Stackable Header x 2  
 Wires  
+Headphones  
 
 # Methodology
 
