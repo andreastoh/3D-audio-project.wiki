@@ -2,8 +2,8 @@ Welcome to the ATTIX: 3D-audio-project wiki!
 
 This wiki is a guide on how to build a device which can playback 3D audio from a Single Sound Source and Multiple Sound Sources using either a joystick or a head tracking Inertial Movement Unit (IMU).
 
-![ATTIX (Top View)](https://cloud.githubusercontent.com/assets/26575295/24187607/ababcb68-0f18-11e7-9d62-7ce351f50c7d.jpeg)
-![ATTIX (Side View)](https://cloud.githubusercontent.com/assets/26575295/24187617/ba505fb2-0f18-11e7-8e98-2088961b6e1c.jpeg)
+![ATTIX (Top View)](https://cloud.githubusercontent.com/assets/26575295/24188121/14a6ca62-0f1b-11e7-921f-ef76ebf6783a.jpeg)
+![ATTIX (Side View)](https://cloud.githubusercontent.com/assets/26575295/24188125/18f6e2d2-0f1b-11e7-8486-689c44e103b4.jpeg)
 
 # Intro
 
