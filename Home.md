@@ -1,6 +1,9 @@
-Welcome to the 3D-audio-project wiki!
+Welcome to the ATTIX: 3D-audio-project wiki!
 
 This wiki is a guide on how to build a device which can playback 3D audio from a Single Sound Source and Multiple Sound Sources using either a joystick or a head tracking Inertial Movement Unit (IMU).
+
+![ATTIX (Top View)](https://cloud.githubusercontent.com/assets/26575295/24187607/ababcb68-0f18-11e7-9d62-7ce351f50c7d.jpeg)
+![ATTIX (Side View)](https://cloud.githubusercontent.com/assets/26575295/24187617/ba505fb2-0f18-11e7-8e98-2088961b6e1c.jpeg)
 
 # Intro
 
@@ -40,3 +43,5 @@ Headphones
 ![LiPo Battery with Charger](https://cdn.sparkfun.com/assets/learn_tutorials/2/2/4/LiPo_USB_Charger_tutorial_pics-01.jpg)
 3. A [Bluetooth Module Tutorial by SparkFun](https://learn.sparkfun.com/tutorials/using-the-bluesmirf/all) describe how the Bluetooth Modules are setup to communicate and link automatically. Reading the [Command Reference and User's Guide of RN-42](https://cdn.sparkfun.com/assets/1/e/e/5/d/5217b297757b7fd3748b4567.pdf) is highly recommended as it provides useful information in programming the Bluetooth modules through command mode.
 ![BlueSMiRF Silver](https://cdn.sparkfun.com/assets/a/d/a/9/6/521783c3757b7fa1528b456a.png)
+4. Once step 1-3 is completed, integration of the Razor IMU, Bluetooth and LiPo battery can be done. A mount for the components was 3D printed out and velcro-ed to the top of the headphones to act as a wireless head tracker. The SolidWorks file for the mount used for 3D printing is in the repository.
+![Head Tracker on Headphones](https://cloud.githubusercontent.com/assets/26575295/24187623/c1299c54-0f18-11e7-9ce4-562d49d32437.jpeg)
