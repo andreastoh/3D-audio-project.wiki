@@ -42,6 +42,8 @@ Headphones
 2. For the LiPo Battery USB charger, the [SparkFun LiPo USB Hookup Guide](https://learn.sparkfun.com/tutorials/lipo-usb-charger-hookup-guide) provides a great insight on how to begin using LiPo batteries.
 ![LiPo Battery with Charger](https://cdn.sparkfun.com/assets/learn_tutorials/2/2/4/LiPo_USB_Charger_tutorial_pics-01.jpg)
 3. A [Bluetooth Module Tutorial by SparkFun](https://learn.sparkfun.com/tutorials/using-the-bluesmirf/all) describe how the Bluetooth Modules are setup to communicate and link automatically. Reading the [Command Reference and User's Guide of RN-42](https://cdn.sparkfun.com/assets/1/e/e/5/d/5217b297757b7fd3748b4567.pdf) is highly recommended as it provides useful information in programming the Bluetooth modules through command mode. Bluetooth Silver Mate would be a better choice over the BlueSMiRF Silver because it fits nicely with the FTDI Breakout and Razor IMU. There will be some wiring overlap for the BlueSMiRF Silver but the problem it causes is minimal.
-![BlueSMiRF Silver](https://cdn.sparkfun.com/assets/a/d/a/9/6/521783c3757b7fa1528b456a.png)
+![BlueSMiRF Silver](https://cdn.sparkfun.com/assets/a/d/a/9/6/521783c3757b7fa1528b456a.png)  
+Through the Bluetooth Command Modes, change the settings such that one of the Bluetooth modules is a master and the other is the slave. Program the master to recognize the address of the slave module.
+![Bluetooth Command Modes](https://cloud.githubusercontent.com/assets/26575295/24192109/e132b1c4-0f28-11e7-8da4-df1de054805a.png)
 4. Once step 1-3 is completed, integration of the Razor IMU, Bluetooth and LiPo battery can be done. A mount for the components was 3D printed out and velcro-ed to the top of the headphones to act as a wireless head tracker. The SolidWorks file for the mount used for 3D printing is in the repository.
 ![Head Tracker on Headphones](https://cloud.githubusercontent.com/assets/26575295/24187623/c1299c54-0f18-11e7-9ce4-562d49d32437.jpeg)
