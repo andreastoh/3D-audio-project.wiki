@@ -50,5 +50,8 @@ Through the Bluetooth Command Modes, change the settings such that one of the Bl
 5. Assemble the components according to the Fritzing diagram on a breadboard to test if the prototype is working. The two mini push buttons act as a 'Next' and 'Previous' button. They joystick controls the positioning of the sound source. The switch enables the Bluetooth to be switched on or off. The red buttons controls between using the joystick or using the Razor IMU as the control for positioning of sound source. An additional green button is later added on to select between single or multiple sound sources.  
 ![Fritzing Sketch Breadboard](https://cloud.githubusercontent.com/assets/26575295/24306116/647bcd54-10fa-11e7-9765-3eec3376cbda.jpg)
 
+Here is a picture of the breadboard in real life.
+![BB IRL](https://cloud.githubusercontent.com/assets/26575295/24306363/518087c0-10fb-11e7-9ee6-749355fd33c0.png)
+
 Once the breadboard is functioning well, transferring it onto a printed circuit board is just a matter of good soldering. Here are the schematics for the PCB layout.  
 ![Schematic for PCB](https://cloud.githubusercontent.com/assets/26575295/24306120/686c1be4-10fa-11e7-8892-1c4e246088c3.jpg)
