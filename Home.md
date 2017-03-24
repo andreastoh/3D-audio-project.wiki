@@ -47,3 +47,4 @@ Through the Bluetooth Command Modes, change the settings such that one of the Bl
 ![Bluetooth Command Modes](https://cloud.githubusercontent.com/assets/26575295/24192109/e132b1c4-0f28-11e7-8da4-df1de054805a.png)
 4. Once step 1-3 is completed, integration of the Razor IMU, Bluetooth and LiPo battery can be done. A mount for the components was 3D printed out and velcro-ed to the top of the headphones to act as a wireless head tracker. The SolidWorks file for the mount used for 3D printing is in the repository.
 ![Head Tracker on Headphones](https://cloud.githubusercontent.com/assets/26575295/24187623/c1299c54-0f18-11e7-9ce4-562d49d32437.jpeg)
+5. Assemble the components according to the Fritzing diagram on a breadboard to test if the prototype is working.  
