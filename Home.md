@@ -47,4 +47,8 @@ Through the Bluetooth Command Modes, change the settings such that one of the Bl
 ![Bluetooth Command Modes](https://cloud.githubusercontent.com/assets/26575295/24192109/e132b1c4-0f28-11e7-8da4-df1de054805a.png)
 4. Once step 1-3 is completed, integration of the Razor IMU, Bluetooth and LiPo battery can be done. A mount for the components was 3D printed out and velcro-ed to the top of the headphones to act as a wireless head tracker. The SolidWorks file for the mount used for 3D printing is in the repository.
 ![Head Tracker on Headphones](https://cloud.githubusercontent.com/assets/26575295/24187623/c1299c54-0f18-11e7-9ce4-562d49d32437.jpeg)
-5. Assemble the components according to the Fritzing diagram on a breadboard to test if the prototype is working.  
+5. Assemble the components according to the Fritzing diagram on a breadboard to test if the prototype is working. The two mini push buttons act as a 'Next' and 'Previous' button. They joystick controls the positioning of the sound source. The switch enables the Bluetooth to be switched on or off. The red buttons controls between using the joystick or using the Razor IMU as the control for positioning of sound source. An additional green button is later added on to select between single or multiple sound sources.  
+![Fritzing Sketch Breadboard](https://cloud.githubusercontent.com/assets/26575295/24306116/647bcd54-10fa-11e7-9765-3eec3376cbda.jpg)
+
+Once the breadboard is functioning well, transferring it onto a printed circuit board is just a matter of good soldering. Here are the schematics for the PCB layout.  
+![Schematic for PCB](https://cloud.githubusercontent.com/assets/26575295/24306120/686c1be4-10fa-11e7-8892-1c4e246088c3.jpg)
