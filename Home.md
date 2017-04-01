@@ -52,7 +52,7 @@ Through the Bluetooth Command Modes, change the settings such that one of the Bl
 Here is a picture of the breadboard in real life but missing the buttons, bluetooth and switch.
 ![BB IRL](https://cloud.githubusercontent.com/assets/26575295/24306363/518087c0-10fb-11e7-9ee6-749355fd33c0.png)
 Once the breadboard is functioning well, transferring it onto a printed circuit board is just a matter of good soldering. Here are the schematics for the PCB layout.  
-![Schematic for PCB](https://cloud.githubusercontent.com/assets/26575295/24306120/686c1be4-10fa-11e7-8892-1c4e246088c3.jpg)
+![Schematic for PCB](https://cloud.githubusercontent.com/assets/26575295/24580561/8ff664ec-173c-11e7-8064-bb365d290999.png)
 
 Links integrating the system were created using the Teensy Audio System Design Tool for the Teensy Audio Library. Access the design tool here: https://www.pjrc.com/teensy/gui/
 ![Teensy Audio System Design Tool](https://cloud.githubusercontent.com/assets/26575295/24578495/e43c3cb2-1713-11e7-9dcf-2e4791869185.png)
