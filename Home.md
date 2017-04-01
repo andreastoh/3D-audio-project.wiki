@@ -56,3 +56,6 @@ Once the breadboard is functioning well, transferring it onto a printed circuit 
 
 Links integrating the system were created using the Teensy Audio System Design Tool for the Teensy Audio Library. Access the design tool here: https://www.pjrc.com/teensy/gui/
 ![Teensy Audio System Design Tool](https://cloud.githubusercontent.com/assets/26575295/24578495/e43c3cb2-1713-11e7-9dcf-2e4791869185.png)
+
+To program the Teensy, Teensyduino software has to be installed. Teensyduino is an extension of the Arduino IDE. Learn how to install Teensyduino here: https://www.pjrc.com/teensy/teensyduino.html
+![Teensyduino](https://cloud.githubusercontent.com/assets/26575295/24579714/0f87f370-172d-11e7-8891-9ef072d2dec0.jpg)
