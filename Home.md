@@ -12,6 +12,8 @@ This tutorial describes the process needed to build a 3D audio device that is po
 * 3D Movies  
 * Personal 3D Music player  
 * Audio Therapy  
+* Training Simulations  
+* Educational Purposes  
 
 # Materials
 
